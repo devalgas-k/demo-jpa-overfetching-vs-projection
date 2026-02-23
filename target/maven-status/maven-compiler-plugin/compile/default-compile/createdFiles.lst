@@ -1,0 +1,7 @@
+com/example/demo/DemoApplication.class
+com/example/demo/repository/CategoryRepository.class
+com/example/demo/domain/Article.class
+com/example/demo/dto/ArticleSummary.class
+com/example/demo/web/ArticleController.class
+com/example/demo/domain/Category.class
+com/example/demo/repository/ArticleRepository.class

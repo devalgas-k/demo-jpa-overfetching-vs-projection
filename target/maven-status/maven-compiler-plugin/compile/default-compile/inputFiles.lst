@@ -1,0 +1,7 @@
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-sql-hygiene/src/main/java/com/example/demo/DemoApplication.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-sql-hygiene/src/main/java/com/example/demo/domain/Article.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-sql-hygiene/src/main/java/com/example/demo/domain/Category.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-sql-hygiene/src/main/java/com/example/demo/dto/ArticleSummary.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-sql-hygiene/src/main/java/com/example/demo/repository/ArticleRepository.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-sql-hygiene/src/main/java/com/example/demo/repository/CategoryRepository.java
+/Users/devalgas/Documents/projets/perso/devlog/Spring/2026/demo-sql-hygiene/src/main/java/com/example/demo/web/ArticleController.java
